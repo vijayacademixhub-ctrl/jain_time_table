@@ -49,7 +49,8 @@ function label(s: Session): string {
 
 function describe(g: ClassGroup): string {
   const first = g.sessions[0];
-  const sections = g.sessions.map((s) => `${s.semester}${s.section}`).join('+');
+  const names = g.sessions.map((s) => `${s.semester}${s.section}`);
+  const sections = names.length > 3 ? `${names.slice(0, 3).join('+')} and ${names.length - 3} more` : names.join('+');
   return `${first.subject} (Sem ${sections}) ${formatTime(g.start)}-${formatTime(g.end)}`;
 }
 

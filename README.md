@@ -41,7 +41,7 @@ Secrets such as API keys belong in Vercel **Environment Variables** (server side
 
 ## Data model and clash checks
 
-`scripts/build_data.py` reads the source workbooks and writes `src/data/dataset.json` (faculty emails are left out). That file, its loader `src/data/index.ts` and the regression test `src/domain/dataset.test.ts` are git-ignored for now because they hold faculty names and hours; they exist only where the workbooks are. Run the script whenever the workbooks change:
+`scripts/build_data.py` reads the source workbooks and writes `src/data/dataset.json` (faculty emails are left out). That file, and the regression test `src/domain/dataset.test.ts` are git-ignored for now because they hold faculty names and hours; they exist only where the workbooks are. Run the script whenever the workbooks change:
 
 ```bash
 python3 scripts/build_data.py
