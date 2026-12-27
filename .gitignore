@@ -8,3 +8,7 @@ playwright-report
 
 # Source workbooks contain faculty emails; keep local until the repository is confirmed private
 data/source/
+
+# Generated from the local workbooks (faculty names and log-in times); run scripts/build_data.py
+src/data/
+src/domain/dataset.test.ts
