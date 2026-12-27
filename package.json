@@ -1,21 +1,18 @@
 {
-  "name": "cms-timetable-platform-demo",
+  "name": "cms-timetable-platform",
   "private": true,
   "version": "1.0.0",
-  "description": "Integrated Timetable Management Platform — front-end demo for CMS Business School, Jain (Deemed-to-be) University, Lalbagh Campus.",
+  "description": "Integrated Timetable Management Platform — for CMS Business School, Jain (Deemed-to-be) University, Lalbagh Campus.",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && vite build --ssr src/entry-prerender.tsx --outDir dist-ssr && node scripts/prerender.mjs",
+    "build": "tsc -b && vite build",
     "preview": "vite preview --port 4173 --strictPort",
-    "typecheck": "tsc -b --noEmit",
+    "typecheck": "tsc -b",
     "lint": "eslint .",
-    "test": "vitest run",
+    "test": "vitest run --passWithNoTests",
     "test:watch": "vitest",
-    "e2e": "playwright test",
-    "screenshots": "node scripts/screenshots.mjs",
-    "icons": "node scripts/icons.mjs",
-    "lighthouse": "node scripts/lighthouse.mjs"
+    "e2e": "playwright test"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.0",

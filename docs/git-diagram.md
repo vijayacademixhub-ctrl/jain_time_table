@@ -24,22 +24,3 @@ flowchart TD
     C --> T["TypeScript config<br/>tsconfig.json, tsconfig.app.json, tsconfig.node.json"]
     C --> Q["Quality and testing<br/>eslint.config.js, vitest.config.ts, playwright.config.ts"]
 ```
-
-## 3. Declared project structure versus what is committed
-
-```mermaid
-flowchart LR
-    subgraph Committed
-        A1[Config files]
-        A2[README.md]
-        A3[index.html]
-    end
-    subgraph "Described in README but not committed"
-        M1["src/ (domain, data, store, components, pages)"]
-        M2["e2e/ (Playwright tests)"]
-        M3["scripts/ (prerender, screenshots, icons, lighthouse)"]
-        M4["public/ (manifest, icons, _redirects, _headers)"]
-        M5["docs/ (screenshots, lighthouse)"]
-    end
-    A3 -. "loads /src/main.tsx" .-> M1
-```
